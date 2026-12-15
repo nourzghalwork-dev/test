@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Factures (données sensibles) : on garde seulement le dossier
+factures/*
+!factures/.gitkeep
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+
+# Résultats et checkpoints (données sensibles)
+output/*
+!output/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
